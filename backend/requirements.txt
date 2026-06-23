@@ -27,3 +27,6 @@ llama-index-embeddings-huggingface
 qdrant_client
 pytest
 pytest-mock
+sqlmodel
+alembic
+pyjwt
